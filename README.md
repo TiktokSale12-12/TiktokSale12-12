@@ -1,7 +1,1 @@
-![img](https://github.com/user-attachments/assets/bf42888f-b242-499d-bb00-e325e920cd7e)
-
-![img](https://github.com/user-attachments/assets/ca9d2527-f55f-4bd1-bf54-8adb93da5431)
-
-<div align=“center”>
- <img src="https://files.catbox.moe/j7n711.gif” width=“200”>
-
+<img width="800" height="364" alt="z8574525787106_47ee42eaefe3c9e9e76b1654fcac84f2" src="https://github.com/user-attachments/assets/833c9253-73e6-43fa-b7aa-f58d87ba0ca2" />
